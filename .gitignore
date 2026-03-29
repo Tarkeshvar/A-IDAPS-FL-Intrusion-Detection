@@ -2,24 +2,40 @@
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Dataset files
-data/
+# Virtual environments
+venv/
+env/
+.env/
+
+# Dataset files (large)
 *.csv
+*.zip
+*.tar
+*.gz
 
-# Model files
+# Trained ML models
 *.pkl
+*.joblib
+*.h5
 
-# Output folder (generated files)
-outputs/
+# Logs
+*.log
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Virtual environments
-venv/
-.env/
+# VS Code settings (optional)
+.vscode/
+
+# Ignore dataset folder if you create one
+data/
+
+# Ignore temporary files
+*.tmp
+*.temp

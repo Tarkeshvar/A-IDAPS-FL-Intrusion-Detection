@@ -83,5 +83,4 @@ Python, Pandas, NumPy, Scikit-learn, XGBoost, SMOTE, Matplotlib, Seaborn.
 
 ## Author
 
-**Tarkeshvar Mani**
-Madan Mohan Malaviya University of Technology, Gorakhpur
+**Tarkeshvar Mani Yadav**
